@@ -26,6 +26,66 @@ operators.forEach((button) => {
   });
 });
 
+const equal = document.querySelector("#equalbtn");
+const clear = document.querySelector("#clearbtn");
+const backspace = document.querySelector("#deletebtn");
+const decimal = document.querySelector("#dotbtn");
+
+let dot1 = false;
+let dot2 = false;
+
+equal.addEventListener("click", () => {
+  let res;
+  if (num != "" && op != "" && num1 != "") {
+    res = operate(num, op, num1);
+    ans.value = res;
+    num = res;
+    num1 = "";
+    op = "";
+    dot1 = String(num).includes(".");
+    dot2 = false;
+  }
+});
+
+clear.addEventListener("click", () => {
+  num1 = "";
+  num = "";
+  op = "";
+  ans.value = "";
+  dot1 = false;
+  dot2 = false;
+});
+
+backspace.addEventListener("click", () => {
+  if (op == "") {
+    if (num.at(-1) == ".") {
+      dot1 = false;
+    }
+    num = num.slice(0, -1);
+  } else if (op != "" && num1 == "") {
+    op = "";
+  } else {
+    if (num1.at(-1) == ".") {
+      dot2 = false;
+    }
+    num1 = num1.slice(0, -1);
+  }
+
+  ans.value = op == "" ? num : num + " " + op + " " + num1;
+});
+
+decimal.addEventListener("click", () => {
+  if (dot1 == false && op == "") {
+    num = num == "" ? "0" + "." : num + ".";
+    dot1 = true;
+  } else if (dot2 == false && op != "") {
+    num1 = num1 == "" ? "0" + "." : num1 + ".";
+    dot2 = true;
+  }
+
+  ans.value = op == "" ? num : num + " " + op + " " + num1;
+});
+
 function operate(x, op, y) {
   x = Number(x);
   y = Number(y);
