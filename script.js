@@ -97,6 +97,30 @@ decimal.addEventListener("click", () => {
   ans.value = op == "" ? num : num + " " + op + " " + num1;
 });
 
+document.addEventListener("keydown", (event) => {
+  if (event.key == "Enter" || event.key == "=") {
+    equal.click();
+  } else if (event.key == "Backspace") {
+    backspace.click();
+  } else if (event.key == "Escape") {
+    clear.click();
+  } else if (event.key == ".") {
+    decimal.click();
+  } else {
+    numbers.forEach((button) => {
+      if (button.textContent == event.key) {
+        button.click();
+      }
+    });
+
+    operators.forEach((button) => {
+      if (button.textContent == event.key) {
+        button.click();
+      }
+    });
+  }
+});
+
 function operate(x, op, y) {
   x = Number(x);
   y = Number(y);
