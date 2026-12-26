@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#container {
+  height: 480px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  border: 2px solid black;
+  border-radius: 12px;
+  padding: 20px;
+  background-color: grey;
+}
+
+#display {
+  width: 100%;
+  height: 75px;
+  font-size: 32px;
+  text-align: right;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+}
+
+#row1,
+#row2,
+#row3,
+#row4,
+#row5 {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+#Sevenbtn,
+#Eightbtn,
+#Ninebtn,
+#Fourbtn,
+#Fivebtn,
+#Sixbtn,
+#Onebtn,
+#Twobtn,
+#Threebtn,
+#deletebtn,
+#dotbtn,
+#dividebtn,
+#multibtn,
+#subbtn,
+#addbtn,
+#equalbtn {
+  color: whitesmoke;
+  background-color: black;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+  height: 60px;
+  width: 65px;
+  font-size: 18px;
+}
+
+#clearbtn,
+#Zerobtn {
+  color: whitesmoke;
+  background-color: black;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+  font-size: 18px;
+  height: 60px;
+  width: 145px;
+}
