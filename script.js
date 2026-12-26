@@ -7,8 +7,18 @@ let num = "";
 let op = "";
 let num1 = "";
 
+let resDisplayed = false;
+
 numbers.forEach((button) => {
   button.addEventListener("click", () => {
+    if (resDisplayed == true && op == "") {
+      num = "";
+      num1 = "";
+      dot1 = false;
+      dot2 = false;
+      resDisplayed = false;
+    }
+
     if (op == "") {
       num = num + button.textContent;
     } else {
@@ -42,6 +52,7 @@ equal.addEventListener("click", () => {
     num = res;
     num1 = "";
     op = "";
+    resDisplayed = true;
     dot1 = String(num).includes(".");
     dot2 = false;
   }
@@ -114,5 +125,9 @@ function mulno(x, y) {
 }
 
 function divno(x, y) {
-  return x / y;
+  if (y == 0) {
+    return "Nope.Not today";
+  } else {
+    return x / y;
+  }
 }
