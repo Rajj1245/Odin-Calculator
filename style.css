@@ -9,6 +9,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  background-color: #181818;
 }
 
 #container {
@@ -19,10 +20,10 @@ body {
   justify-content: center;
   align-items: center;
   gap: 15px;
-  border: 2px solid black;
+  border: none;
   border-radius: 12px;
   padding: 20px;
-  background-color: grey;
+  background-color: #222222;
 }
 
 #display {
@@ -33,6 +34,8 @@ body {
   padding: 10px;
   border: none;
   border-radius: 8px;
+  background-color: #111111;
+  color: white;
 }
 
 #row1,
@@ -57,17 +60,36 @@ body {
 #Onebtn,
 #Twobtn,
 #Threebtn,
-#deletebtn,
-#dotbtn,
+#dotbtn {
+  color: whitesmoke;
+  background-color: #303030;
+  cursor: pointer;
+  border-radius: 10px;
+  border: none;
+  height: 60px;
+  width: 65px;
+  font-size: 18px;
+}
+
 #dividebtn,
 #multibtn,
 #subbtn,
-#addbtn,
-#equalbtn {
-  color: whitesmoke;
-  background-color: black;
+#addbtn {
+  color: white;
+  background-color: #3976b9;
   cursor: pointer;
-  border-radius: 8px;
+  border-radius: 10px;
+  border: none;
+  height: 60px;
+  width: 65px;
+  font-size: 18px;
+}
+
+#equalbtn {
+  color: white;
+  background-color: #2fc45b;
+  cursor: pointer;
+  border-radius: 10px;
   border: none;
   height: 60px;
   width: 65px;
@@ -75,11 +97,29 @@ body {
 }
 
 #clearbtn,
+#deletebtn {
+  color: #ff7185;
+  background-color: #3b3b3b;
+  cursor: pointer;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+  height: 60px;
+}
+
+#clearbtn {
+  width: 135px;
+}
+
+#deletebtn {
+  width: 65px;
+}
+
 #Zerobtn {
   color: whitesmoke;
-  background-color: black;
+  background-color: #303030;
   cursor: pointer;
-  border-radius: 8px;
+  border-radius: 10px;
   border: none;
   font-size: 18px;
   height: 60px;
